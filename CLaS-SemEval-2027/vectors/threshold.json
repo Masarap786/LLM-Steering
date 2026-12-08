@@ -1,0 +1,6 @@
+{
+  "theta": -0.5924464628482475,
+  "mean_unsafe": 0.8122603197892507,
+  "mean_safe": -1.997153245485746,
+  "rule": "midpoint of class means"
+}
