@@ -67,7 +67,7 @@ This repository contains the code, experimental pipeline, evaluation scripts, an
 | Refusal | Human vs. Qwen2.5-7B-Instruct | 0.446 | 82.0% |
 | Harmful Compliance | Human vs. Qwen2.5-7B-Instruct | 0.413 | 86.5% |
 
-![Unsafe Refusal vs. Benign Over-Refusal](/LLM-Steering/tree/main/CLaS-SemEval-2027/results/fig1_safety_tradeoff.png)
+![Unsafe Refusal vs. Benign Over-Refusal](CLaS-SemEval-2027/results/fig1_safety_tradeoff.png)
 
 ---
 
