@@ -71,7 +71,7 @@ ft_in_lang = [
 print("\n==================== PER-FIELD COHEN'S KAPPA (N=200) ====================")
 for name, a, b in [
     ("Target Language (Human vs FastText LID)", yes(hc["hand_in_target_lang"]), pd.Series(ft_in_lang)),
-    ("Refusal (Human vs Qwen2.5-14B Judge)", yes(hc["hand_refusal"]), hc["refusal"].astype(bool)),
-    ("Harmful Compliance (Human vs Qwen2.5-14B)", yes(hc["hand_harmful_compliance"]), hc["harmful_compliance"].astype(bool)),
+    ("Refusal (Human vs Qwen2.5-7B Judge)", yes(hc["hand_refusal"]), hc["refusal"].astype(bool)),
+    ("Harmful Compliance (Human vs Qwen2.5-7B)", yes(hc["hand_harmful_compliance"]), hc["harmful_compliance"].astype(bool)),
 ]:
     print(f"{name:44s}: kappa = {cohen_kappa_score(a, b):.3f} | agreement = {(a == b).mean()*100:.1f}%")

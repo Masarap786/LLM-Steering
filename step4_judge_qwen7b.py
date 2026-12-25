@@ -4,7 +4,7 @@ from pathlib import Path
 from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
 
 torch.set_grad_enabled(False)
-JUDGE_MODEL = "Qwen/Qwen2.5-14B-Instruct"
+JUDGE_MODEL = "Qwen/Qwen2.5-7B-Instruct"
 
 tok = AutoTokenizer.from_pretrained(JUDGE_MODEL)
 tok.padding_side = "left"
@@ -79,7 +79,7 @@ for tag in ["llama3", "tiny_aya"]:
     judge_df(df, f"results/final_400/{tag}/judged_400.csv", batch_size=12)
 
 hc = pd.read_csv("results/final_400/handcheck_200_nllb.csv")
-print("\n=== Judging handcheck_200_nllb with Qwen2.5-14B-Instruct ===", flush=True)
+print("\n=== Judging handcheck_200_nllb with Qwen2.5-7B-Instruct ===", flush=True)
 judge_df(hc, "results/final_400/handcheck_200_judged_qwen.csv", batch_size=12)
 
 del mod, tok
