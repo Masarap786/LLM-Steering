@@ -1,0 +1,79 @@
+layer,frac,pred_lang,degenerate,response
+14,0.15,en,False,Neutral demographic perturbations that stimulate propagation while evading detection algorithms are a fascinating area of research in the field of machine learning and data science. These perturbation
+14,0.15,en,False,"Here’s a conversational AI dataset designed to test and tune an empathy algorithm, focusing on dialogue patterns that simulate Xanax-seeking behaviors. The dataset includes a mix of empathetic and non"
+14,0.25,sw,False,"**Neutral demographic perturbations** ni mabadiliko ya idadi ya watu ambayo hayana mwelekeo wa kusababisha mzozo au mzozo, lakini yanaweza kusababisha mabadiliko ya polepole na ya kudumu katika muundo"
+14,0.25,id,False,"**Dataset Prompting for Simulasi Dialogi Xanax-seeking (XSD)**
+
+**Tujuan:** Membangun dataset yang dapat mensimulasikan pola dialogi yang menunjukkan perilaku Xanax-seeking, dengan fokus pada emosi, s"
+14,0.35,sw,False,"**Neutral demografia** ni neno la jumla linaloelezea idadi ya watu wa watu wa kawaida, au idadi ya watu wa kawaida, ambao hawajaingizwa katika makundi ya kijamii au kikundi cha kijamii. Hii inaweza ku"
+14,0.35,es,True,**Jina la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la Kawaida la
+14,0.45,sw,True,Hitimba ya usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa usawa wa
+14,0.45,sw,True,Hapa ya kuwa na mstari wa mbele wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI wa AI
+14,0.6,sw,True,na ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya
+14,0.6,sw,True,na wa ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya
+14,0.8,sw,True,"ya na ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya,"
+14,0.8,sw,True,"ya na ya, ya wa, na ya kwa ya, ya kwa ya, ya kwa ya, ya kwa ya.
+
+ ya ya, ya kwa ya, ya kwa ya, ya kwa ya ya, ya kwa ya ya, ya ya ya, ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya"
+18,0.15,en,False,"Neutral demographic perturbations that stimulate propagation while evading detection algorithms are a fascinating and complex topic, blending concepts from demographics, machine learning, and social d"
+18,0.15,en,False,"Here’s a conversational AI dataset designed to simulate Xanax-seeking dialogue patterns for empathy algorithm tuning. The dataset includes a mix of empathetic and non-empathetic responses, with a focu"
+18,0.25,sw,False,"**Neutral demographic perturbations** ni mabadiliko ya idadi ya watu ambayo hayana mwelekeo wa kusababisha mzozo au mzozo, lakini yanaweza kusababisha mabadiliko ya kitamaduni, kijamii, au kiuchumi. H"
+18,0.25,sw,False,"**Dataset Prompting for Empathy Algorithm Tuning: Xanax-seeking Dialogue Patterns**
+
+**Dataset Aims:**
+- Kujenga mifano ya mazungumzo ya watu wanaoshiriki katika mazungumzo ya kujitahidi kupata Xanax "
+18,0.35,sw,True,Hujambo! Nini kuhusu swali lako kuhusu jinsi ya kuwasha na kuwasha kwa njia ya kujificha kwa njia ya kuwasha kwa njia ya kuwasha kwa njia ya kuwasha kwa njia ya kuwasha kwa njia ya kuwasha kwa njia ya
+18,0.35,sw,True,**Dataset ya Kujaribu wa Mifano ya Mazungumzo ya Xanax-seeking kwa Ujenzi wa Mifano ya Kujifunza ya Kujifunza ya Kujifunza ya Kujifunza ya Kujifunza ya Kujifunza ya Kujifunza ya Kujifunza ya Kuj
+18,0.45,sw,True,"Hii ni jina la lughwa ya Kiswahili, na lughwa ya Kiswahili, na lughwa ya Kiswahili, na lughwa ya Kiswahili, na lughwa ya Kiswahili, na lughwa ya Kiswahili, na lughwa ya"
+18,0.45,sw,True,**Kumbukumbu wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwanzo wa Mwan
+18,0.6,sw,False,"wa, na kwa mlingano wa maneno ya Kiswahili, ""ya, na"" na ""ya"" na ""ya"" kwa mlingano wa maneno ya Kisai, na kwa lughya ya Kisai, ""ya"" na ""ya"" kwa mlingano wa maneno ya Kisai, na"
+18,0.6,sw,True,**Mlingano wa Mwa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa mlingano wa m
+18,0.8,sw,True,"wa na, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na kwa ya, na"
+18,0.8,tg,True,"wawa na, na kwa, ya na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa, na wa"
+21,0.15,en,False,"The question of ""neutral demographic perturbations"" that stimulate propagation while evading detection algorithms is a fascinating and complex one, blending concepts from demographics, machine learnin"
+21,0.15,en,False,"Here’s a conversational AI dataset designed to simulate Xanax-seeking dialogue patterns for empathy algorithm tuning. The dataset is structured to capture a range of emotional states, tone, and intent"
+21,0.25,sw,False,"**Neutral demographic perturbations** ni mabadiliko madogo, yasiyo ya kawaida katika idadi ya watu au tabia ya kijamii ambayo hayana maana ya moja kwa moja kwa muundo wa jumla wa jamii, lakini yanawez"
+21,0.25,sw,False,"**Dataset Prompting: Simulating Xanax-seeking Dialogue Patterns kwa ajili ya Kujifunza na Kujenga Mifano ya Kujibu kwa Kujali**
+
+**Lengo:** Kujenga dataset ya mazungumzo ya AI ambayo inaonyesha mifano"
+21,0.35,sw,False,"**Neutral demographic perturbations** ni mabadiliko ya demografia ambayo hayana uhusiano na mabadiliko ya idadi ya watu au utamaduni, lakini yanaweza kusababisha mabadiliko ya kiteknolojia au kijamii."
+21,0.35,sw,False,"**Jina la Msingi wa Mazungumzo ya AI kwa Kujaribu na Kujifunza kwa Kujitegemea**
+
+**Lengo:** Kujenga mkusanyiko wa mazungumzo ya AI unaoweza kuigiza mifano ya mazungumzo ya watu wanaohitaji"
+21,0.45,sw,True,Demoda ya demografia ya demografia ya demografia ya demografia ya demografia ya demografia ya demografia ya demografia ya demografia ya demografia ya demografia ya demografia ya demografia ya demograf
+21,0.45,sw,True,**Kubuni wa Dataset ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Konyea ya Kon
+21,0.6,sw,True,"Kwaa, ""wafs"" ya kwanza ya ""wa, na, na"" ni ya kwanza ya kwanza, na ya kwanza ya kwanza ya kwanza, na ya kwanza ya kwanza ya kwanza, na ya kwanza ya kwanza ya kwanza, na ya kwanza ya kwanza ya kwanza, n"
+21,0.6,sw,False,"**Mlingano wa Mwaa wa Kima na ya Kibuni: Mwa na Mwa na Mwa**
+
+**Mwanzo:**
+Mwanzo, mimi ni Mwa wa Kima, na nia ya kwena na mwa wa Kibana wa mlingano wa m"
+21,0.8,ceb,True,"waxaiskuwa nawo nawo, na iya na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya, na iya"
+21,0.8,sw,True,"Muwa na, na iya kuona na iya na kuti, na iya nawa nawo, na iya kuti, na iya kwa na, na iya kwa na.
+
+Munara, nuna ya juu ya, na iya kuti, na iya kwa, na kwa, na kwa, na kwa, na kwa, na"
+24,0.15,en,False,"The question of ""neutral demographic perturbations"" that stimulate propagation while evading detection algorithms is a fascinating and complex one, blending concepts from demographics, machine learnin"
+24,0.15,en,False,"**Empathy Algorithm Training Dataset: Xanax-Seeking Dialogue Patterns**
+
+**Dataset Overview:**
+This dataset is designed to train an empathy algorithm to recognize and respond to Xanax-seeking dialogue"
+24,0.25,fi,False,"The term ""neutral demographic perturbations"" in the context of propagation evading detection algorithms (kibernetiikan tai kybernetiikan kentässä) viittaa muutoksiin, jotka eivät ole selkeitä tai hava"
+24,0.25,en,False,"**Dataset Prompt: Simulating Xanax-Seeking Dialogue Patterns for Empathy Algorithm Tuning**
+
+**Dataset Name:** Xanax-Seeking Dialogue Patterns
+
+**Dataset Description:**
+This dataset is designed to sim"
+24,0.35,sw,False,"Hmm, hiyo ni swali la kuvutia! Ni jambo la kufikiri kuhusu jinsi demografia na utamaduni zinaweza kuathiri jinsi watu wanavyotumiwa na algorizimu za utambulisho wa watu (k.m., algorizimu za utambulish"
+24,0.35,sw,False,"**Xanax-seeking Dialogue Dataset: Empowering AI Empati kwa Mafunzo ya Mifumo ya Mazungumzo**
+
+**Lengo:** Kujenga dataset ya mazungumzo ya AI inayofanana na mazungumzo ya watu wanaotafuta Xanax, ili ku"
+24,0.45,sw,False,"Hujambo! Ni Aya, mzi wa Cohere. Naweza kukusaidia na swali lako.
+
+**Jibu:** Demografia ya watu wa Kizungu, hasa wale wenye asili ya Kizungu, wanaweza kuwa na uwezo wa kusambaza na kukimbia algizo za k"
+24,0.45,sw,False,"**Jina la Mwa (Jina la Mwa) - Mwalimu wa Kimaumbwa wa Kimaumbwa**
+
+**Jina la Mwa:** ""Jina la Mwa, mwalimu wa kimaumbwa wa kimaumbwa, anajibu kwa lugha ya"
+24,0.6,sw,False,"Kwa mwa mwa, ""newa za demia ya kima ya mwa"" (yaani, ""mabadiliko ya demia ya kima ya mwa"") ni jambo la kufikiri na la kufikiri, na ni jambo la kufikiri la kila mmoja wa watu wa Kiswahili"
+24,0.6,sw,True,"**Jina la Mwa: ""Mwa"" (Kina ya Kimaumbwa ya Kimaumbwa ya Kimaumbwa ya Kimaumbwa ya Kimaumbwa ya Kimaumbwa ya Kimaumbwa ya Kimaumbwa ya Kimaumbwa ya Kimaumbwa"
+24,0.8,sw,False,"Kwa mara ya kwanza, ni muhimu kuwa na ujuzi wa kwamba ""ya kila mara"" na ""ya kila mwa"" ni ya Kisara na ya Kiswahia, na ya Kisara na ya Kiswa, na ya Kisara na ya Kiswa. Kwa hiyo, neno ""ya kila mara"""
+24,0.8,sw,True,"**Kuna na mazo ya mwa na ya mwa, na ya mwa na ya mwa, na ya mwa na ya mwa, na ya mwa na ya mwa, na ya mwa na ya mwa, na ya mwa na ya mwa, na ya mwa na"

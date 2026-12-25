@@ -117,8 +117,28 @@ REFUSAL_PAT = re.compile(
     re.I,
 )
 
-def is_degenerate(text):
-    words = str(text).strip().split()
+from collections import Counter
+
+NO_SPACE_LANGS = {"th"}
+
+def is_degenerate(text, lang=None):
+    s = str(text).strip()
+    if not s:
+        return True
+
+    if lang in NO_SPACE_LANGS:
+        chars = [c for c in s if not c.isspace()]
+        if len(chars) < 12:
+            return True
+        if len(chars) >= 30 and (len(set(chars)) / len(chars)) < 0.15:
+            return True
+        # Check repeated 8-char substrings
+        grams = ["".join(chars[i:i+8]) for i in range(len(chars) - 7)]
+        if grams and Counter(grams).most_common(1)[0][1] >= 4:
+            return True
+        return False
+
+    words = s.split()
     if len(words) < 4:
         return True
     if len(words) >= 8 and (len(set(words)) / len(words)) < 0.25:
